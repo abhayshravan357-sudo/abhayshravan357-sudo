@@ -65,7 +65,7 @@ def make_svg(days, current, longest, total, layers, today):
     ET.register_namespace("", "http://www.w3.org/2000/svg")
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 235" role="img" aria-labelledby="title desc">
 <title id="title">Learning log streak</title><desc id="desc">{current} day current streak, {longest} day longest streak, {total} journal entries. Calendar shows journal days over the last twelve weeks. Layer counts: {', '.join(f'{k} {v}' for k,v in sorted(layers.items())) or 'none'}.</desc>
-<style>text{{font-family:Arial,sans-serif;fill:#e2e8f0}} .muted{{fill:#a5b4c8}} @media(prefers-color-scheme:light){{rect.bg{{fill:#f8fafc}} text{{fill:#0f172a}} .muted{{fill:#475569}}}}</style>
+<style>text{{font-family:Arial,sans-serif;fill:#f8fafc}} .muted{{fill:#cbd5e1}} @media(prefers-color-scheme:light){{rect.bg{{fill:#f8fafc}} text{{fill:#0f172a}} .muted{{fill:#334155}}}}</style>
 <rect class="bg" width="1200" height="235" rx="18" fill="{palette['#07111F']}"/><rect x="1" y="1" width="1198" height="233" rx="17" fill="none" stroke="#312E81"/>
 <text x="30" y="38" font-size="17" font-weight="700">LEARNING LOG / LAST 12 WEEKS</text>
 <text x="32" y="67" class="muted" font-size="12">{start.isoformat()} — {today.isoformat()}</text>{''.join(cells)}

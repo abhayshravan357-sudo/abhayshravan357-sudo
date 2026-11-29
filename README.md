@@ -42,13 +42,6 @@ _No journal entries yet. Add a dated file in `journal/` to start the log._
 
 See [ideas.md](ideas.md) for ideas waiting to be explored.
 
-## Activity
-
-![GitHub contribution activity snake (light theme)](https://raw.githubusercontent.com/abhayshravan357-sudo/abhayshravan357-sudo/output/github-contribution-grid-snake.svg#gh-light-mode-only)
-![GitHub contribution activity snake (dark theme)](https://raw.githubusercontent.com/abhayshravan357-sudo/abhayshravan357-sudo/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
-
-![3D GitHub contribution calendar](https://raw.githubusercontent.com/abhayshravan357-sudo/abhayshravan357-sudo/main/profile-3d-contrib/profile-green-animate.svg)
-
 ## Toolbox
 
 Python · JavaScript · HTML · CSS · Git · GitHub · VS Code
